@@ -1086,6 +1086,100 @@ h2.text {
     font-size: 1.35rem;
 }
 
+.author-block {
+    text-align: center;
+    margin: 30px auto 10px;
+    width: 150%;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 1200px;
+    line-height: 2;
+}
+
+.author-block .authors {
+    font-size: 1.15rem;
+    color: #333;
+}
+
+.author-block .authors .author-item {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.author-block .authors a {
+    color: #333;
+    text-decoration: none;
+}
+
+.author-block .authors a:hover {
+    color: #1a3a6b;
+    text-decoration: underline;
+}
+
+.author-block .authors sup {
+    font-size: 0.7em;
+    color: #888;
+    margin: 0 1px;
+}
+
+.author-block .authors sup .fa-envelope,
+.author-block .author-notes sup .fa-envelope {
+    font-size: 0.95em;
+}
+
+.author-block .affiliations {
+    font-size: 1.0rem;
+    color: #555;
+    margin-top: 8px;
+}
+
+.author-block .affiliations .aff-item {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.author-block .affiliations sup {
+    font-size: 0.7em;
+    color: #888;
+    margin-right: 1px;
+}
+
+.author-block .affiliations .aff-logo {
+    height: 1.1em;
+    vertical-align: middle;
+    margin: 0 2px 0 4px;
+}
+
+.author-block .affiliations .aff-logo.aff-logo-meta {
+    height: 1.45em;
+}
+
+.author-block .author-notes {
+    font-size: 0.92rem;
+    color: #999;
+    margin-top: 10px;
+}
+
+.author-block .author-venue {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #888;
+    margin-top: 6px;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+    .author-block {
+        width: 100%;
+        left: auto;
+        transform: none;
+    }
+    .author-block .authors {
+        font-size: 1.0rem;
+    }
+}
+
 .auto-video {
   width: 130%;
   margin-left: -15%;
